@@ -1,0 +1,9 @@
+package org.example.springresttemplate.model;
+
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+
+public class Post {
+}
